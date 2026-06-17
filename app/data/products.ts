@@ -1,0 +1,68 @@
+import { Product } from '@/types';
+
+export const products: Product[] = [
+  {
+    id: 1,
+    name: 'iPhone 15 Pro Max',
+    description: 'A17 Pro chip. Titanium design. 48MP camera with 5x optical zoom.',
+    image: 'https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?w=900&q=90',
+    category: 'Smartphones',
+    badge: 'Best Seller',
+  },
+  {
+    id: 2,
+    name: 'Samsung Galaxy S24 Ultra',
+    description: 'Galaxy AI. 200MP camera. Built-in S Pen. 7 years of updates.',
+    image: 'https://images.unsplash.com/photo-1610945415295-d9bbf067e59c?w=900&q=90',
+    category: 'Smartphones',
+    badge: 'AI Powered',
+  },
+  {
+    id: 3,
+    name: 'OnePlus 12',
+    description: 'Snapdragon 8 Gen 3. 100W charging. Hasselblad cameras.',
+    image: 'https://images.unsplash.com/photo-1598327105666-5b89351aff97?w=900&q=90',
+    category: 'Smartphones',
+    badge: 'Popular',
+  },
+  {
+    id: 4,
+    name: 'AirPods Pro 2',
+    description: 'Adaptive Audio. 2x ANC. Personalized Spatial Audio.',
+    image: 'https://images.unsplash.com/photo-1606220588913-b3aacb4d2f46?w=900&q=90',
+    category: 'Earbuds',
+    badge: 'Top Rated',
+  },
+  {
+    id: 5,
+    name: 'Samsung Galaxy Watch 6',
+    description: 'Sapphire crystal. Body composition. Sleep coaching. ECG.',
+    image: 'https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=900&q=90',
+    category: 'Smart Watches',
+    badge: 'New',
+  },
+  {
+    id: 6,
+    name: 'Samsung 45W Super Fast Charger',
+    description: 'Super fast charging. GaN technology. Compatible with USB-C devices.',
+    image: 'https://images.unsplash.com/photo-1583863788434-e58a36330cf0?w=900&q=90',
+    category: 'Chargers',
+    badge: 'Fast Charge',
+  },
+  {
+    id: 7,
+    name: 'Anker 20000mAh Power Bank',
+    description: 'High-capacity. Dual USB-C. 60W PD fast charging. Airplane safe.',
+    image: 'https://images.unsplash.com/photo-1600086827875-a63b01f1335c?w=900&q=90',
+    category: 'Power Banks',
+    badge: '20K mAh',
+  },
+  {
+    id: 8,
+    name: 'Premium Silicone Phone Case',
+    description: 'Soft microfibre lining. MagSafe compatible. Drop protection.',
+    image: 'https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=900&q=90',
+    category: 'Accessories',
+    badge: 'Slim Fit',
+  },
+];
